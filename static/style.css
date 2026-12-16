@@ -1,0 +1,35 @@
+:root { --bg:#eef2f7; --navy:#0b4a7d; --ink:#1d2b38; --muted:#5f7183; --card:#fff; --line:#dbe3ec; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; line-height:1.5; }
+.wrap { max-width:1000px; margin:0 auto; padding:26px 16px 40px; }
+h1 { margin:0; color:var(--navy); font-size:clamp(1.5rem,4vw,2rem); }
+h2 { color:var(--navy); font-size:1.15rem; margin:28px 0 12px; }
+.sub { color:var(--muted); margin:4px 0 0; }
+.bar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+.bar span { color:var(--muted); font-size:.9rem; }
+button { font:inherit; font-weight:600; background:var(--navy); color:#fff; border:0; border-radius:8px; padding:8px 15px; cursor:pointer; margin-left:10px; }
+button:hover { background:#083a63; }
+button:focus-visible { outline:3px solid #8cbbe0; outline-offset:2px; }
+button:disabled { opacity:.6; cursor:wait; }
+
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+.card h3 { margin:0 0 4px; font-size:1.05rem; color:var(--navy); }
+.lbl { color:var(--muted); font-size:.85rem; }
+.aqi { font-size:2.6rem; font-weight:700; color:var(--navy); line-height:1.15; }
+.badge { display:inline-block; color:#fff; font-size:.8rem; font-weight:600; padding:2px 10px; border-radius:99px; margin:4px 0 10px; }
+.vals { border-top:1px solid var(--line); padding-top:10px; display:grid; grid-template-columns:1fr 1fr; gap:4px 12px; font-size:.92rem; }
+.vals b { font-weight:600; }
+.stamp { margin-top:10px; color:var(--muted); font-size:.78rem; }
+.box { position:relative; height:270px; }
+.box.tall { height:330px; }
+
+.tablewrap { overflow-x:auto; border-radius:12px; border:1px solid var(--line); background:var(--card); }
+table { border-collapse:collapse; width:100%; min-width:640px; font-size:.92rem; }
+th { background:var(--navy); color:#fff; text-align:center; padding:10px 8px; font-weight:600; }
+td { text-align:center; padding:10px 8px; border-top:1px solid var(--line); }
+.about p { margin:6px 0 0; color:var(--muted); }
+footer { margin-top:26px; text-align:center; color:var(--muted); font-size:.82rem; }
+footer a { color:var(--navy); }
+#msg { color:#b02a2a; font-weight:600; margin-top:12px; }
